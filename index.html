@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff5f7);
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      margin: 0;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 20px;
+      background-color: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background-color: #e63e5c;
+    }
+
+    #message {
+      margin-top: 30px;
+      font-size: 18px;
+      max-width: 400px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>For You 💖</h1>
+  <p>Click the button whenever you need a reminder.</p>
+
+  <button onclick="showReason()">Click me</button>
+
+  <div id="message"></div>
+
+  <script>
+    const reasons = [
+      "You make ordinary days feel lighter.",
+      "You’re easy to miss, even in small moments.",
+      "You listen in a way most people don’t.",
+      "You exist in a way that feels comforting.",
+      "You make silence feel safe.",
+      "You’re one of the few people I never get tired of.",
+      "You’re unforgettable in small, quiet ways."
+    ];
+
+    function showReason() {
+      const random = Math.floor(Math.random() * reasons.length);
+      document.getElementById("message").innerText = reasons[random];
+    }
+  </script>
+
+</body>
+</html>
